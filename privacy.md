@@ -87,11 +87,16 @@ processes it on our behalf.
   that folder alone, and you can withdraw it from Android's settings at any
   time. Sprig does not request access to all files on your device.
 
-## Children
+## Children and families
 
-Sprig is a study app and may be used by school-age students. It shows no
-adverts, collects no analytics, and asks for no personal information beyond an
-email address if you choose to sign in.
+Sprig is intended for students aged 13 and over. It shows no adverts, collects
+no analytics, and asks for no personal information beyond an email address if
+you choose to sign in.
+
+If adverts are ever switched on, they are configured to be safe for a family
+whatever the viewer's age: G-rated content only, and never personalised — no
+advert is chosen using anything you studied, wrote or attached. That is set in
+the app itself rather than left to a setting somewhere.
 
 ## Keeping and deleting your data
 
