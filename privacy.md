@@ -65,14 +65,31 @@ processes it on our behalf.
   new or wiped phone can get them back. This copy **excludes** your
   conversations, your room keys and your files, by design.
 
+## Adverts
+
+Sprig shows banner adverts, served by **Google AdMob**. Two things about them
+are set in the app rather than left to a setting somewhere:
+
+- **They are never personalised.** Sprig tells AdMob to treat every user as
+  below the age of consent, which switches off personalised advertising. No
+  advert is ever chosen using what you studied, wrote, attached or searched
+  for. Nothing about your work is sent to an advertiser.
+- **They are rated G** — the same bar as a film anyone can watch.
+
+Google may use an advertising identifier held by your phone to limit how often
+you see the same advert and to detect fraud. You can reset or delete that
+identifier at any time in Android settings under Privacy → Ads, and Sprig will
+carry on working.
+
+Google's own handling of advertising data is described at
+<https://policies.google.com/technologies/partner-sites>.
+
 ## What Sprig does not do
 
 - No analytics. No crash reporting. No tracking of how you use the app.
-- No advertising identifiers are used, and no adverts are shown, unless a
-  future release enables them — in which case this policy will say so before
-  it happens.
-- Your data is never sold, and never shared with anyone beyond the hosting
-  described above.
+- No personalised advertising, ever — see above.
+- Your data is never sold, and never shared with anyone beyond the hosting and
+  the advertising described above.
 - Sprig does not read your contacts, your location, or anything else on your
   phone that it does not need for a feature you asked for.
 
@@ -89,14 +106,12 @@ processes it on our behalf.
 
 ## Children and families
 
-Sprig is intended for students aged 13 and over. It shows no adverts, collects
-no analytics, and asks for no personal information beyond an email address if
-you choose to sign in.
+Sprig is intended for students aged 13 and over. It collects no analytics and
+asks for no personal information beyond an email address if you choose to sign
+in.
 
-If adverts are ever switched on, they are configured to be safe for a family
-whatever the viewer's age: G-rated content only, and never personalised — no
-advert is chosen using anything you studied, wrote or attached. That is set in
-the app itself rather than left to a setting somewhere.
+The adverts it shows are configured to be safe for a family whatever the
+viewer's age: G-rated content only, and never personalised.
 
 ## Keeping and deleting your data
 
